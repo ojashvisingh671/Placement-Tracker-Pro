@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 Placement Tracker Pro
 
 A modern student placement preparation dashboard built using **HTML, CSS, and JavaScript**.
@@ -187,3 +188,6 @@ LinkedIn: www.linkedin.com/in/ojashvi-singh-rajput-74888b289
 ## ⭐ Support
 
 If you found this project useful, consider giving the repository a star.
+=======
+# Placement-Tracker-Pro
+>>>>>>> 6883fd56eb23ed9be90b59fe84c43632187fd4dc
