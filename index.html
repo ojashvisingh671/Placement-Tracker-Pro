@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Placement Tracker Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage" class="login-page">
+
+    <div class="login-box">
+
+        <h1>Placement Tracker Pro</h1>
+
+        <input type="text" id="name" placeholder="Full Name">
+
+        <input type="text" id="college" placeholder="College Name">
+
+        <input type="email" id="email" placeholder="Email">
+
+        <input type="text" id="branch" placeholder="Branch">
+
+        <input type="text" id="goalRole" placeholder="Target Role">
+
+        <input type="number" id="packageGoal" placeholder="Target Package (LPA)">
+
+        <input type="url" id="github" placeholder="GitHub Profile">
+
+        <input type="url" id="linkedin" placeholder="LinkedIn Profile">
+
+        <button id="loginBtn">
+            Create Profile
+        </button>
+
+    </div>
+
+</div>
+
+<!-- MAIN APP -->
+
+<div id="app" class="app hidden">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2>🚀 PTR Pro</h2>
+
+        <ul>
+
+            <li data-section="dashboard">
+                🏠 Dashboard
+            </li>
+
+            <li data-section="profile">
+                👤 Profile
+            </li>
+
+            <li data-section="dsa">
+                📚 DSA Tracker
+            </li>
+
+            <li data-section="projects">
+                💻 Projects
+            </li>
+
+            <li data-section="goals">
+                🎯 Goals
+            </li>
+
+            <li data-section="analytics">
+                📈 Analytics
+            </li>
+
+            <li data-section="achievements">
+                🏆 Achievements
+            </li>
+
+            <li data-section="interviews">
+                🎤 Interviews
+            </li>
+
+            <li data-section="applications">
+                📄 Applications
+            </li>
+
+            <li data-section="records">
+                📅 Records
+            </li>
+
+            <li data-section="settings">
+                ⚙ Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- CONTENT -->
+
+    <main class="content">
+
+        <!-- DASHBOARD -->
+
+        <section id="dashboard" class="section active">
+
+            <h1>Dashboard</h1>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>DSA Problems</h3>
+                    <p id="problemCount">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Projects</h3>
+                    <p id="projectCount">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Goals</h3>
+                    <p id="goalCount">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Streak</h3>
+                    <p id="streakCount">0</p>
+                </div>
+
+            </div>
+
+            <div class="readiness-box">
+
+                <h2>Placement Readiness</h2>
+
+                <div class="progress">
+                    <div id="readinessBar"></div>
+                </div>
+
+                <p id="readinessText">
+                    Beginner
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PROFILE -->
+
+        <section id="profile" class="section">
+
+            <h1>Profile</h1>
+
+            <div class="profile-card">
+
+                <div class="profile-image">
+                    👤
+                </div>
+
+                <div>
+
+                    <h2 id="profileName"></h2>
+
+                    <p id="profileId"></p>
+
+                    <p id="profileCollege"></p>
+
+                    <p id="profileGoal"></p>
+
+                    <p id="profilePackage"></p>
+
+                    <a id="githubLink" target="_blank">
+                        GitHub
+                    </a>
+
+                    <br>
+
+                    <a id="linkedinLink" target="_blank">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DSA -->
+
+        <section id="dsa" class="section">
+
+            <h1>DSA Tracker</h1>
+
+            <input type="text" id="problemName" placeholder="Problem Name">
+
+            <select id="difficulty">
+
+                <option>Easy</option>
+                <option>Medium</option>
+                <option>Hard</option>
+
+            </select>
+
+            <input type="text" id="topic" placeholder="Topic">
+
+            <button id="addProblemBtn">
+                Add Problem
+            </button>
+
+            <ul id="problemList"></ul>
+
+        </section>
+
+        <!-- PROJECTS -->
+
+        <section id="projects" class="section">
+
+            <h1>Projects</h1>
+
+            <input type="text" id="projectName" placeholder="Project Name">
+
+            <input type="text" id="projectTech" placeholder="Technology">
+
+            <input type="url" id="projectGithub" placeholder="GitHub Link">
+
+            <button id="addProjectBtn">
+                Add Project
+            </button>
+
+            <ul id="projectList"></ul>
+
+        </section>
+
+        <!-- GOALS -->
+
+        <section id="goals" class="section">
+
+            <h1>Goals</h1>
+
+            <input type="text" id="goalName" placeholder="Goal">
+
+            <input type="date" id="goalDate">
+
+            <button id="addGoalBtn">
+                Add Goal
+            </button>
+
+            <ul id="goalList"></ul>
+
+        </section>
+
+        <!-- ANALYTICS -->
+
+        <section id="analytics" class="section">
+
+            <h1>Analytics</h1>
+
+            <div class="chart-container">
+
+                <canvas id="pieChart"></canvas>
+
+            </div>
+
+            <div class="chart-container">
+
+                <canvas id="lineChart"></canvas>
+
+            </div>
+
+            <div class="chart-container">
+
+                <canvas id="barChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+
+        <section id="achievements" class="section">
+
+            <h1>Achievements</h1>
+
+            <div id="achievementContainer">
+
+                <div class="achievement">
+                    🏅 First Problem
+                </div>
+
+                <div class="achievement">
+                    🔥 7 Day Streak
+                </div>
+
+                <div class="achievement">
+                    💻 First Project
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INTERVIEW TRACKER -->
+
+        <section id="interviews" class="section">
+
+            <h1>Interview Tracker</h1>
+
+            <input type="text" id="companyName" placeholder="Company">
+
+            <input type="text" id="interviewRound" placeholder="Round">
+
+            <select id="interviewStatus">
+
+                <option>Applied</option>
+                <option>Selected</option>
+                <option>Rejected</option>
+
+            </select>
+
+            <button id="addInterviewBtn">
+                Add Interview
+            </button>
+
+            <ul id="interviewList"></ul>
+
+        </section>
+
+        <!-- APPLICATIONS -->
+
+        <section id="applications" class="section">
+
+            <h1>Job Applications</h1>
+
+            <input type="text" id="jobCompany" placeholder="Company">
+
+            <input type="text" id="jobRole" placeholder="Role">
+
+            <button id="addApplicationBtn">
+                Add Application
+            </button>
+
+            <ul id="applicationList"></ul>
+
+        </section>
+
+        <!-- RECORDS -->
+
+        <section id="records" class="section">
+
+            <h1>Activity Records</h1>
+
+            <ul id="activityList"></ul>
+
+        </section>
+
+        <!-- SETTINGS -->
+
+        <section id="settings" class="section">
+
+            <h1>Settings</h1>
+
+            <button id="themeToggle">
+                🌙 Toggle Theme
+            </button>
+
+            <button id="exportData">
+                📤 Export Data
+            </button>
+
+            <button id="importData">
+                📥 Import Data
+            </button>
+
+            <button id="resetData">
+                🗑 Reset Data
+            </button>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
